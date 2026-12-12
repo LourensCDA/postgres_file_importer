@@ -1,2 +1,4 @@
-files/*
 .env
+files/
+__pycache__/
+.pytest_cache/

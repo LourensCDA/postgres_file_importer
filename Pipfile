@@ -6,9 +6,10 @@ name = "pypi"
 [packages]
 openpyxl = "*"
 python-dotenv = "*"
-psycopg2 = "*"
+psycopg2-binary = "*"
 
 [dev-packages]
+pytest = "*"
 
 [requires]
 python_version = "3.10"
